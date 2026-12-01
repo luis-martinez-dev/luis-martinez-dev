@@ -1,16 +1,16 @@
-## Hi there 👋
+### Hola, soy Luis Martinez 👋
+**Desarrollador Backend (Node.js / Express) & Analista de Datos / Operaciones**
 
-<!--
-**luis-martinez-dev/luis-martinez-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cuento con experiencia en el desarrollo de microservicios, integración de APIs REST, comunicación en tiempo real (Socket.io) y conciliación y análisis de datos financieros y operativos.
 
-Here are some ideas to get you started:
+#### 🛠️ Stack Tecnológico & Herramientas
+* **Backend:** Node.js, Express.js, JavaScript (ES6+), Socket.io, REST APIs
+* **Bases de Datos y Análisis:** PostgreSQL, MongoDB, SQL, Python (Pandas), Excel Avanzado
+* **Infraestructura y Control de Versiones:** Git, GitHub, Linux, optimización de rendimiento
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📌 Proyectos Destacados
+**
+
+#### 📫 Contacto
+* **Email:** luismartinez200522@gmail.com
+* **Ubicación:** Trujillo, Venezuela (Disponible para trabajo remoto)
