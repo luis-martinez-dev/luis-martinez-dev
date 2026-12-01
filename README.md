@@ -9,7 +9,8 @@ Cuento con experiencia en el desarrollo de microservicios, integración de APIs 
 * **Infraestructura y Control de Versiones:** Git, GitHub, Linux, optimización de rendimiento
 
 #### 📌 Proyectos Destacados
-**
+*https://github.com/luis-martinez-dev/financial-reconciliation-api*
+*https://github.com/luis-martinez-dev/realtime-market-monitor*
 
 #### 📫 Contacto
 * **Email:** luismartinez200522@gmail.com
