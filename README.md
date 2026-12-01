@@ -9,8 +9,8 @@ Cuento con experiencia en el desarrollo de microservicios, integración de APIs 
 * **Infraestructura y Control de Versiones:** Git, GitHub, Linux, optimización de rendimiento
 
 #### 📌 Proyectos Destacados
-*https://github.com/luis-martinez-dev/financial-reconciliation-api*
-*https://github.com/luis-martinez-dev/realtime-market-monitor*
+* **[Financial Reconciliation API](https://github.com/luis-martinez-dev/financial-reconciliation-api)** — API REST en Node.js y Express para conciliación automatizada de transacciones y auditoría financiera.
+* **[Realtime Market Monitor](https://github.com/luis-martinez-dev/realtime-market-monitor)** — Microservicio en Node.js, Express y Socket.io para transmisión de precios en tiempo real mediante WebSockets.
 
 #### 📫 Contacto
 * **Email:** luismartinez200522@gmail.com
